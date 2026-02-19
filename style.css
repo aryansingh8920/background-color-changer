@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    transition: background 0.3s ease;
+}
+.container{
+    text-align: center;
+}
+h1{
+    margin-bottom: 20px;
+}
+#colorCode{
+    font-size: 24px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+button{
+    padding: 10px 20px;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: black;
+    color: white;
+}
